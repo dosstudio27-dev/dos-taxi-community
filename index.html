@@ -1,11 +1,21 @@
 <!doctype html>
-<html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#151515"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png"><title>DOS TAXI Community</title><link rel="stylesheet" href="./style.css"></head>
-<body><main><header><div><strong>DOS <span>TAXI</span></strong><small>Community · 1.0.0</small></div><select id="lang" aria-label="Language"><option value="ky">KG</option><option value="ru">RU</option><option value="en">EN</option></select></header><p id="offline" class="offline" role="status" hidden></p><button id="install" type="button" hidden data-t="install">Тиркемени орнотуу</button>
-<h1 data-t="title">Такси заказын сыноо</h1><p class="notice" data-t="notice">Демо: чыныгы такси чакырбайт. Ойлоп табылган даректерди гана колдонуңуз.</p>
-<div class="layout"><section><h2 data-t="estimate">Жол акысын эсептөө</h2><form id="order">
-<label for="from" data-t="from">Кайдан</label><input id="from" required minlength="2" maxlength="80" autocomplete="off" placeholder="А пункту">
-<label for="to" data-t="to">Кайда</label><input id="to" required minlength="2" maxlength="80" autocomplete="off" placeholder="Б пункту">
-<label for="km" data-t="km">Аралык (км)</label><input id="km" type="number" min="0.1" max="300" step="0.1" required value="5">
-<div class="fare"><span data-t="price">Болжолдуу баа</span><strong id="fare">135 сом</strong><small data-t="rates">Сыноо тарифи: 60 сом + 15 сом/км, минимум 80 сом.</small></div>
-<button class="primary" data-t="create">Демо заказ түзүү</button><p id="error" role="alert"></p>
-</form></section><section><h2 data-t="dispatch">Диспетчердин сыноо тактасы</h2><p data-t="local">Заказдар ушул баракта гана сакталат; жаңыртканда өчөт.</p><div id="rides" aria-live="polite"></div><button id="clear" type="button" data-t="clear">Демо заказдарды тазалоо</button></section></div><footer><a href="https://github.com/dosstudio27-dev/dos-taxi-community" data-t="source">Ачык код жана сунуштар</a></footer></main><script type="module" src="./app.mjs"></script></body></html>
+<html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#151515"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png"><title>DOS TAXI Community</title><link rel="stylesheet" href="./shift.css"></head>
+<body><main>
+<header><b>DOS <em>TAXI</em> <small>Community 2.0</small></b>
+<select id="lang" aria-label="Language"><option value="ky">Кыргызча</option><option value="ru">Русский</option><option value="en">English</option><option value="uz">O‘zbekcha</option><option value="kk">Қазақша</option></select></header>
+<p id="notice"></p>
+<div class="grid"><section>
+<h1 id="title"></h1>
+<div class="row"><label><span id="origin"></span><select id="a"></select></label>
+<label><span id="destination"></span><select id="b"></select></label></div>
+<svg viewBox="0 0 360 172" aria-hidden="true" id="map"></svg>
+<div class="row"><strong id="path"></strong><b id="price"></b></div>
+<p id="rate"></p>
+<label><span id="cost"></span><input type="number" id="expense" value="35" min="0" max="100000" step="1" required></label>
+<button id="add"></button>
+</section>
+<section><h2 id="shift"></h2><div id="totals" aria-live="polite"></div>
+<h2 id="drivers"></h2><div id="cars"></div>
+<h2 id="queue"></h2><div id="rides" aria-live="polite"></div></section></div>
+<footer><a href="classic.html" id="manual"></a><a id="osm" rel="noreferrer" href="https://www.openstreetmap.org/search?query=Ala-Buka%20Kyrgyzstan" target="_blank"></a><a id="feedback" href="https://github.com/dosstudio27-dev/dos-taxi-community/issues"></a></footer>
+</main><script type="module" src="./shift.mjs"></script></body></html>

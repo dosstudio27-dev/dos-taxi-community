@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 — 2027-01-01
+- Plan routes on an offline fictional network and dispatch three simulated drivers.
+- Track completed trip income, expenses and net in KGS.
+- Added Uzbek and Kazakh to the main simulator, retained the three-language manual tool.
+- Expanded route, driver, accounting and mobile checks.
+
 ## 1.0.0 — 2027-01-01
 - Added English UI, language selector, and three-language usage guides.
 - Added installable PWA and offline static cache; no ride data persisted.
@@ -15,3 +21,4 @@
 
 ## 0.1.0 — 2027-01-01
 - Initial MIT-licensed local fare and ride-state simulator with Kyrgyz and Russian UI.
+

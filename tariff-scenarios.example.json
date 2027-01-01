@@ -1,0 +1,7 @@
+{
+  "distancesKm": [1, 3.5, 5, 12, 20],
+  "plans": [
+    {"name": "Example A", "base": 60, "perKm": 15, "minimum": 80},
+    {"name": "Example B", "base": 40, "perKm": 20, "minimum": 70}
+  ]
+}

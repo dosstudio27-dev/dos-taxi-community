@@ -7,6 +7,14 @@ npm test
 npm start
 ```
 Open http://127.0.0.1:4173. Use fictitious pickup and destination labels and enter distance manually. Fare estimates use a configurable pure function; the sample tariff is illustrative, not a real fare. Create a demo ride, then accept it, mark it in progress, and complete it, or cancel at permitted stages.
+## Tariff Lab
+Compare synthetic trip distances across hypothetical pricing plans with the offline CLI.
+
+```sh
+node tariff-lab-cli.mjs tariff-scenarios.example.json
+```
+
+See [Tariff Lab documentation](TARIFF_LAB.md) for the input schema and reusable API. Results are not live prices.
 ## Кыргызча
 Бул жергиликтүү такси кызматтары үчүн эсептөө жана заказдын абалын үйрөнүүчү ачык демо. Чыныгы заказ жөнөтүлбөйт, GPS жана төлөм жок. Ойлоп табылган даректерди гана жазыңыз. `npm test` текшерет; `npm start` жергиликтүү демону ачат.
 ## Scope and limitations
@@ -15,6 +23,6 @@ Open http://127.0.0.1:4173. Use fictitious pickup and destination labels and ent
 - This is not production dispatch: there is no authentication, shared storage, routing, payment, GPS or notification service.
 - Core helpers can be reused or tested independently. The web server binds to localhost and serves a fixed file allowlist.
 ## Contributing
-Propose improvements via issues and pull requests after this repository is published. Include tests for changed fare and ride-state behavior. Do not include real passenger or driver data or secrets.
+Propose improvements via issues and pull requests. Read [contributor guidelines](CONTRIBUTING.md) and the [changelog](CHANGELOG.md). Include tests for changed fare and ride-state behavior. Do not include real passenger or driver data or secrets.
 ## License
 MIT license for this new code only. No license is granted over the existing DOS TAXI service or its assets.

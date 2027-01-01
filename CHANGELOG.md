@@ -1,6 +1,12 @@
 # Changelog
 
-## Community improvement (unreleased)
+## 1.0.0 — 2027-01-01
+- Added English UI, language selector, and three-language usage guides.
+- Added installable PWA and offline static cache; no ride data persisted.
+- Added local HTTP security and release checks.
+- Added basic secret-pattern checker.
+
+## Community improvement
 - Added a reusable, zero-dependency tariff comparison module and local JSON command-line tool.
 - Added fictional example scenarios and Kyrgyz/English usage documentation.
 - Added tests for totals, ties, input bounds, immutability and command-line behavior.

@@ -1,0 +1,2 @@
+# Security
+Use only fictional labels in the demo. No real names, phone numbers, locations, payments or API keys belong in this repository. The demo is local-only and must not be used as a production taxi service. Report potential vulnerabilities privately to the repository owner via GitHub private vulnerability reporting if enabled; do not disclose sensitive information in public issues. Before deploying beyond localhost, add proper authentication, authorization, privacy controls and a security review.

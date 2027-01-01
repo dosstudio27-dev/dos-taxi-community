@@ -1,0 +1,20 @@
+# DOS TAXI Community
+An independent, minimal, zero-dependency taxi fare and dispatch simulator for learning and prototyping small local transport workflows. Kyrgyz and Russian UI. It is not connected to DOS TAXI's commercial service.
+## Run
+Requires Node.js 20+. No npm install, account, API key, or payment needed.
+```sh
+npm test
+npm start
+```
+Open http://127.0.0.1:4173. Use fictitious pickup and destination labels and enter distance manually. Fare estimates use a configurable pure function; the sample tariff is illustrative, not a real fare. Create a demo ride, then accept it, mark it in progress, and complete it, or cancel at permitted stages.
+## Кыргызча
+Бул жергиликтүү такси кызматтары үчүн эсептөө жана заказдын абалын үйрөнүүчү ачык демо. Чыныгы заказ жөнөтүлбөйт, GPS жана төлөм жок. Ойлоп табылган даректерди гана жазыңыз. `npm test` текшерет; `npm start` жергиликтүү демону ачат.
+## Scope and limitations
+- New standalone implementation; no copied commercial code, private data, live backend, keys, or existing service integration.
+- No external requests or persistence. Demo records disappear after refresh.
+- This is not production dispatch: there is no authentication, shared storage, routing, payment, GPS or notification service.
+- Core helpers can be reused or tested independently. The web server binds to localhost and serves a fixed file allowlist.
+## Contributing
+Propose improvements via issues and pull requests after this repository is published. Include tests for changed fare and ride-state behavior. Do not include real passenger or driver data or secrets.
+## License
+MIT license for this new code only. No license is granted over the existing DOS TAXI service or its assets.
